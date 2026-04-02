@@ -39,6 +39,14 @@ cd atlassian-cli
 cargo install --path crates/cli
 ```
 
+### From Source (dev branch with custom field support)
+
+```bash
+git clone -b dev https://github.com/thereisnotime/atlassian-cli
+cd atlassian-cli
+cargo install --path crates/cli
+```
+
 ### Pre-built Binaries
 
 Download the latest release for your platform from the [Releases page](https://github.com/omar16100/atlassian-cli/releases).
